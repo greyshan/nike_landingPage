@@ -1,0 +1,12 @@
+@import "tailwindcss";
+html,body{
+  background-color: black;
+  color: #fff;
+}
+button:hover{
+  background-color: aqua;
+  transform: translate(1.05);
+  color: black;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
